@@ -76,7 +76,7 @@ class Local(object):
             raise AttributeError(name)
 
 
-class LocalStack(object):
+class LocalStack():
 
     """This class works similar to a :class:`Local` but keeps a stack
     of objects instead.  This is best explained with an example::

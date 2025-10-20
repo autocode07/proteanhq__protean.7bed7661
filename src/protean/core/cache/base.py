@@ -36,7 +36,8 @@ class BaseCache:
         the `key_prefix'. KEY_FUNCTION can be used to specify an alternate
         function with custom key making behavior.
         """
-        return f'{self.key_prefix}:{key}'
+        """TODO: Implement this function"""
+        pass
 
     def add(self, key, value, expiry=None):
         """

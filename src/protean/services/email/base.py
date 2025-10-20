@@ -11,8 +11,10 @@ class BaseEmailBackend:
            # do something with connection
            pass
     """
+
     def __init__(self, fail_silently=False, **kwargs):
-        self.fail_silently = fail_silently
+        """TODO: Implement this function"""
+        pass
 
     def open(self):
         """
@@ -27,27 +29,26 @@ class BaseEmailBackend:
         implementation.
         The default implementation does nothing.
         """
+        """TODO: Implement this function"""
         pass
 
     def close(self):
         """Close a network connection."""
+        """TODO: Implement this function"""
         pass
 
     def __enter__(self):
-        try:
-            self.open()
-        except Exception:
-            self.close()
-            raise
-        return self
+        """TODO: Implement this function"""
+        pass
 
     def __exit__(self, exc_type, exc_value, traceback):
-        self.close()
+        """TODO: Implement this function"""
+        pass
 
     def send_messages(self, email_messages):
         """
         Send one or more EmailMessage objects and return the number of email
         messages sent.
         """
-        raise NotImplementedError(
-            'subclasses of BaseEmailBackend must override send_messages() method')
+        """TODO: Implement this function"""
+        pass

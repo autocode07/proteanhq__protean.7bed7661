@@ -44,9 +44,8 @@ class Text(Field):
 
     def _cast_to_type(self, value):
         """ Convert the value to its string representation"""
-        if isinstance(value, str) or value is None:
-            return value
-        return str(value)
+        """TODO: Implement this function"""
+        pass
 
 
 class Integer(Field):

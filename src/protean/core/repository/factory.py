@@ -113,11 +113,8 @@ class RepositoryFactory:
 
     def close_connections(self):
         """ Close all connections registered with the repository """
-        for conn_name, conn_obj in self.connections.items():
-            conn_info = self.repositories[conn_name]
-            provider = importlib.import_module(conn_info['PROVIDER'])
-            conn_handler = provider.ConnectionHandler(conn_name, conn_info)
-            conn_handler.close_connection(conn_obj)
+        """TODO: Implement this function"""
+        pass
 
 
 repo_factory = RepositoryFactory()

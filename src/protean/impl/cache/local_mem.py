@@ -52,10 +52,8 @@ class LocalMemCache(BaseCache):
         self._expire_info[key] = self.get_backend_expiry(expiry)
 
     def set(self, key, value, expiry=DEFAULT_EXPIRY, version=None):
-        key = self.make_key(key)
-        pickled = pickle.dumps(value, self.pickle_protocol)
-        with self._lock:
-            self._set(key, pickled, expiry)
+        """TODO: Implement this function"""
+        pass
 
     def touch(self, key, expiry=DEFAULT_EXPIRY, version=None):
         key = self.make_key(key)

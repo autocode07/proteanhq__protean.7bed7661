@@ -39,6 +39,8 @@ class BaseAdapter(metaclass=ABCMeta):
     @abstractmethod
     def _create_object(self, model_obj: Any):
         """Create a new model object from the entity"""
+        """TODO: Implement this function"""
+        pass
 
     @abstractmethod
     def _update_object(self, model_obj: Any):

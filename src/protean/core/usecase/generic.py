@@ -190,18 +190,8 @@ class DeleteRequestObject(ValidRequestObject):
     @classmethod
     def from_dict(cls, entity_cls, adict):
         """Initialize a DeleteRequestObject object from a dictionary."""
-        invalid_req = InvalidRequestObject()
-
-        identifier = None
-        if 'identifier' in adict:
-            identifier = adict['identifier']
-        else:
-            invalid_req.add_error('identifier', 'is required')
-
-        if invalid_req.has_errors:
-            return invalid_req
-
-        return cls(entity_cls, identifier)
+        """TODO: Implement this function"""
+        pass
 
 
 class DeleteUseCase(UseCase):

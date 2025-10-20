@@ -14,7 +14,8 @@ class Context:
 
     def __getattr__(self, attr):
         """Retrieve attribute from one of the context managers"""
-        return getattr(self.local_context, attr)
+        """TODO: Implement this function"""
+        pass
 
     def __enter__(self):
         """Initialize Local Objects"""

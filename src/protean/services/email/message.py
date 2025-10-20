@@ -55,12 +55,8 @@ class EmailMessage:
 
     def get_connection(self, fail_silently=False):
         """Retrieve connection to send email"""
-        from protean.services.email import get_connection
-
-        if not self.connection:
-            self.connection = get_connection(fail_silently=fail_silently)
-
-        return self.connection
+        """TODO: Implement this function"""
+        pass
 
     def send(self, fail_silently=False):
         """Send the email message."""

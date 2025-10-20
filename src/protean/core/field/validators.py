@@ -41,8 +41,8 @@ class MinValueValidator:
 class MaxValueValidator:
     """ Validate the maximum value for the field"""
     def __init__(self, max_value):
-        self.max_value = max_value
-        self.error = f'Ensure value is lesser than {self.max_value}'
+        """TODO: Implement this function"""
+        pass
 
     def __call__(self, value):
         if self.max_value and value > self.max_value:
